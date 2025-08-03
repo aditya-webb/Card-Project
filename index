@@ -1,0 +1,101 @@
+<!DOCTYPE html> 
+<html lang="en">
+  <head>
+     <title>
+         card
+     </title> 
+     <link rel="stylesheet" href="styles.css" />
+     </head>   
+     <style>
+      *{
+         margin:0px ;
+          padding:0px ;
+      }  
+      body{ 
+        background-color: grey;
+        padding: 45px;
+        display:flex;
+      }
+      .card{
+         background-color: white;
+          width:344px;
+          height:344px;
+           border-radius: 45px;
+      }
+         .image{
+             padding: 8px;  
+             .image image{ 
+                border-radius:7px;
+             }
+              
+              } 
+               .spana{
+                  padding: 0 34px 0 14px;
+                   
+               }
+              .spana span{
+                 
+                 border:1px solid black;
+                 padding: 1px 5px; 
+                 border-radius:7px; 
+                 font-size: 12px;
+              }
+               .er{
+                  height: 83px; 
+                   width: 3474px;
+               }
+.para{
+     height:100px;
+    width:344px;
+     
+     
+} 
+.button{
+   text-align: centre;
+    
+     
+}
+          .button button{ 
+             padding: 0px 7px;
+            color:purple;                              
+            border-radius:9px;
+             background-color: rgb(170,206,237);
+             width:33px; 
+             height:33px; 
+             font-size: 12px;
+             
+          } 
+          .button button:hover
+           { 
+             padding:45px
+           }
+ </style> 
+<body>
+   <div class="card">
+     <div class="image">
+         <img src="https://www.dreamstime.com/stock-photo-sad-child-sitting-alone-lake-cloudy-day-back-view-image61518804">
+     </div>
+     <div class="spana">
+         <span>
+             nature
+         </span>
+          <span>  
+            lake
+          </span> 
+     </div> 
+     <div class="er">
+           <h1>
+             life is a never ending battle
+           </h1>
+     </div>
+     <div class="para">
+         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Saepe quod magni fuga, ad temporibus ipsam porro maxime repellat ullam veniam cum tenetur sapiente?
+</div>
+ <div class="button">
+     <button>
+         read more
+     </button>
+ </div>
+  </div>
+</body>
+ </html>
